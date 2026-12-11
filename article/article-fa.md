@@ -306,7 +306,6 @@ Tang et al. (2012) هشیاری کارآفرینانه را یکی از مهم�
 
 ## منابع
 
-> فهرست زیر به زبان انگلیسی حفظ شده است تا عنوان آثار، نام نشریات، اطلاعات انتشار و شناسه‌های کتاب‌شناختی تغییر نکنند.
 
 Abreu, M., Demirel, P., Grinevich, V. and Karataş-Ozkan, M. (2016), “Entrepreneurial practices in research-intensive and teaching-led universities”, Small Business Economics, Vol. 47 No. 3, pp. 695-717.
 
@@ -476,7 +475,6 @@ Yatu, L., Bell, R. and Loon, M. (2018), “Entrepreneurship education research i
 
 ## پیوست: گویه‌های حذف‌شده با بار عاملی کمتر از ۰٫۴
 
-این پیوست شامل ۲۸ گویه حذف‌شده از ابزار اندازه‌گیری است؛ این موارد پرسشنامه کامل پژوهش نیستند.
 
 ### آموزش کارآفرینی (۳ گویه)
 
