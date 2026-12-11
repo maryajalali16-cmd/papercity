@@ -96,7 +96,9 @@ Outsios and Kittler (2018) تجربه‌های آموزشی فرد را یکی �
 
 ### هشیاری کارآفرینانه
 
-Kirzner (1979) یکی از نخستین پژوهشگرانی بود که اصطلاح هشیاری کارآفرینانه را برای تحلیل و تبیین شناسایی فرصت‌های کارآفرینانه به کار برد. کرزنر اشاره می‌کند که کارآفرینان، چه در زمان حال و چه در آینده قابل پیش‌بینی، باید نسبت به کشف فرصت‌ها آگاه باشند (Kirzner, 2009). پیش از آن، او استدلال کرده بود که هشیاری کارآفرینانه به متمرکز کردن توجه بر فرصت‌های نادیده‌گرفته‌شده، حتی بدون جست‌وجوی فعالانه آن‌ها، اشاره دارد (Kirzner, 1979). او این ادراک هشیارانه را اشتیاقی برای شکل دادن به تصویری از آینده نامید (Kirzner, 1986). بر اساس یافته‌های او، هشیاری ظرفیت افزودن ارزش به کسب‌وکار را دارد، زیرا به کارآفرینان کمک می‌کند از تغییرات، فرصت‌ها و موقعیت‌های دیده‌نشده آگاه شوند (Kirzner, 1999). او توانایی شناخت و آگاهی از موقعیت‌ها را از منظر توجه به چیزهایی بررسی می‌کند که حتی تصور نمی‌کردیم وجود داشته باشند (Kirzner, 2008). مشخص شده است که هشیاری کارآفرینانه می‌تواند رابطه میان آموزش کارآفرینی و ذهنیت کارآفرینانه کارکنان را میانجی‌گری کند (Naeiji and Ebrahimi, 2017).
+Kirzner (1979) یکی از نخستین پژوهشگرانی بود که اصطلاح هشیاری کارآفرینانه را برای تحلیل و تبیین شناسایی فرصت‌های کارآفرینانه به کار برد. کرزنر اشاره می‌کند که کارآفرینان، چه در زمان حال و چه در آینده قابل پیش‌بینی، باید نسبت به کشف فرصت‌ها آگاه باشند (Kirzner, 2009). ## [صفحه ۵]
+
+پیش از آن، او استدلال کرده بود که هشیاری کارآفرینانه به متمرکز کردن توجه بر فرصت‌های نادیده‌گرفته‌شده، حتی بدون جست‌وجوی فعالانه آن‌ها، اشاره دارد (Kirzner, 1979). او این ادراک هشیارانه را اشتیاقی برای شکل دادن به تصویری از آینده نامید (Kirzner, 1986). بر اساس یافته‌های او، هشیاری ظرفیت افزودن ارزش به کسب‌وکار را دارد، زیرا به کارآفرینان کمک می‌کند از تغییرات، فرصت‌ها و موقعیت‌های دیده‌نشده آگاه شوند (Kirzner, 1999). او توانایی شناخت و آگاهی از موقعیت‌ها را از منظر توجه به چیزهایی بررسی می‌کند که حتی تصور نمی‌کردیم وجود داشته باشند (Kirzner, 2008). مشخص شده است که هشیاری کارآفرینانه می‌تواند رابطه میان آموزش کارآفرینی و ذهنیت کارآفرینانه کارکنان را میانجی‌گری کند (Naeiji and Ebrahimi, 2017).
 
 فرایند دستیابی به فرصت کارآفرینانه توسط افراد هشیار، فرایندی آگاهانه و دقیق است که شناسایی و بهره‌برداری از یک فرصت را دربرمی‌گیرد (Lumpkin and Lichtenstein, 2005). هشیاری کارآفرینانه به‌عنوان منبعی شناختی عمل می‌کند که کارآفرین از آن بهره می‌گیرد و به او امکان می‌دهد در مقایسه با دیگران فرصت‌های کسب‌وکار بیشتری را در بازار شناسایی کند (Helfat and Peteraf, 2015). Lee et al. (2016) با مطالعه هشیاری کارآفرینانه و تأثیر آن بر کارآفرینی سازمانی نشان دادند که هشیاری کارآفرینانه می‌تواند رفتار کارآفرینانه سازمانی را متمایز کند، تصمیم‌گیری تیم مدیریت را سرعت ببخشد و فرایند شناسایی فرصت‌های کارآفرینانه را بهبود دهد.
 
@@ -322,6 +324,8 @@ Tang et al. (2012) هشیاری کارآفرینانه را یکی از مهم�
 
 ## ادامه بحث
 
+## [صفحه ۱۳]
+
 در محیط‌هایی که فناوری و منابع به‌آسانی در دسترس نیستند، شناسایی فرصت‌های کارآفرینانه و بهره‌برداری از آن‌ها احتمالاً چالش‌برانگیزتر خواهد بود. اهمیت ذهنیت کارآفرینانه در پشتیبانی از هشیاری کارآفرینانه و شناسایی فرصت‌های کارآفرینانه می‌تواند به‌ویژه در محیط‌هایی که دستیابی به منابع و فناوری دشوار است، یک مزیت ارزشمند باشد.
 
 ## محدودیت‌های پژوهش و پیشنهادهایی برای پژوهش‌های آینده
@@ -349,6 +353,8 @@ Ardichvili, A., Cardozo, R. and Ray, S. (2003), “A theory of entrepreneurial o
 Avramenko, A. (2012), “Enhancing students’ employability through business simulation”, Education + Training, Vol. 54 No. 5, pp. 355-367.
 
 Bell, R. (2015), “Developing the next generation of entrepreneurs: giving students the opportunity to gain experience and thrive”, The International Journal of Management Education, Vol. 13 No. 1, pp. 37-47.
+
+## [صفحه ۱۴]
 
 Bell, R. (2016), “Unpacking the link between entrepreneurialism and employability: an assessment of the relationship between entrepreneurial attitudes and likelihood of graduate employment in a professional field”, Education + Training, Vol. 58 No. 1, pp. 2-17.
 
@@ -387,6 +393,8 @@ Dehghanpour Farashah, A. (2013), “The process of impact of entrepreneurship ed
 Dutta, D.K., Li, J. and Merenda, M. (2011), “Fostering entrepreneurship: impact of specialization and diversity in education”, International Entrepreneurship and Management Journal, Vol. 7 No. 2, pp. 163-179.
 
 Farsi, J.Y., Modarresi, M., Motavaseli, M. and Salamzadeh, A. (2014), “Institutional factors affecting academic entrepreneurship: the case of University of Tehran”, Economic Analysis, Vol. 47, pp. 139-159.
+
+## [صفحه ۱۵]
 
 Fornell, C. and Larcker, D.F. (1981), “Evaluating structural equation models with unobservable variables and measurement error”, Journal of Marketing Research, Vol. 18 No. 1, pp. 39-50.
 
@@ -430,6 +438,8 @@ Kirzner, I.M. (2009), “The alert and creative entrepreneur: a clarification”
 
 Kozlinska, I. (2012), Fundamental View of the Outcomes of Entrepreneurship Education, The University of Tartu Faculty of Economics and Business Administration Working Paper, No. 90, Tartu.
 
+## [صفحه ۱۶]
+
 Krauss, S.I., Frese, M., Friedrich, C. and Unger, J.M. (2005), “Entrepreneurial orientation: a psychological model of success among southern African small business owners”, European Journal of Work and Organizational Psychology, Vol. 14 No. 3, pp. 315-344.
 
 Krueger, N. (2015), Entrepreneurial Education in Practice-Part 1 the Entrepreneurial Mindset, OCDE, Paris.
@@ -465,6 +475,8 @@ Neneh, B.N. (2019), “From entrepreneurial alertness to entrepreneurial behavio
 Netemeyer, R., Bearden, W. and Sharma, S. (2003), Scaling Procedures: Issues and Applications, Sage, London.
 
 Nowiński, W., Haddoud, M.Y., Lančarič, D., Egerová, D. and Czeglédi, C. (2019), “The impact of entrepreneurship education, entrepreneurial self-efficacy and gender on entrepreneurial intentions of university students in the Visegrad countries”, Studies in Higher Education, Vol. 44 No. 2, pp. 361-379.
+
+## [صفحه ۱۷]
 
 Nyadu-Addo, R. and Mensah, M.S.B. (2018), “Entrepreneurship education in Ghana – the case of the KNUST entrepreneurship clinic”, Journal of Small Business and Enterprise Development, Vol. 25 No. 4, pp. 573-590.
 
@@ -503,6 +515,8 @@ Yatu, L., Bell, R. and Loon, M. (2018), “Entrepreneurship education research i
 1. نظریه‌هایی را که در درس کارآفرینی آموزش داده می‌شوند، درک می‌کنم.
 2. در طول درس کارآفرینی، از کارآفرینانِ دارای تجربه عملی آموختم.
 3. در طول درس کارآفرینی، از مطالعات موردیِ کارآفرینان موفق آموختم.
+
+## [صفحه ۱۸]
 
 ### هشیاری کارآفرینانه (۷ گویه)
 
