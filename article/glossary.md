@@ -25,7 +25,7 @@
 | Composite reliability (CR) | پایایی ترکیبی |
 | Cronbach’s alpha | آلفای کرونباخ |
 | Coefficient of determination (R²) | ضریب تعیین |
-| Predictive relevance (Q²) | توان ارتباط پیش‌بینانه |
+| Predictive relevance (Q²) | ارتباط پیش‌بینانه |
 | Goodness of fit (GOF) | شاخص نیکویی برازش |
 | Mediation | میانجی‌گری |
 | Partial mediation | میانجی‌گری جزئی |
