@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#222"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<g stroke="#222" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M330 285H770"/><path d="M320 310L490 455"/><path d="M620 455L770 310"/></g>
+<g fill="#1677ed" stroke="#0757bb" stroke-width="2"><circle cx="260" cy="285" r="75"/><circle cx="840" cy="285" r="75"/><circle cx="550" cy="490" r="70"/></g>
+<g font-family="Arial,sans-serif" fill="white" font-size="25" text-anchor="middle"><text x="260" y="294">EE</text><text x="840" y="294">EA</text><text x="550" y="499">EM</text></g>
+<g font-family="Arial,sans-serif" font-size="24" fill="#111" font-style="italic"><text x="535" y="265">8.705</text><text x="390" y="390">6.042</text><text x="690" y="390">2.912</text></g>
+<g font-family="Arial,sans-serif" font-size="17" fill="#111">
+<text x="35" y="35" font-size="22" font-weight="bold">t-statistics for measurement items</text>
+<text x="35" y="70">EE: EE1 30.634 · EE2 35.840 · EE3 27.165 · EE5 21.587 · EE6 16.571 · EE7 17.371 · EE10 15.185</text>
+<text x="35" y="100">EA: EA14 25.930 · EA15 51.579 · EA16 24.741 · EA17 23.203 · EA18 27.126 · EA19 21.542</text>
+<text x="35" y="130">EM: EM24 32.949 · EM25 15.584 · EM26 13.346 · EM42 5.482</text>
+<text x="35" y="590" font-size="18">EE = Entrepreneurship education | EA = Entrepreneurial alertness | EM = Entrepreneurial mindset</text>
+</g></svg>
