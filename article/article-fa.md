@@ -1,4 +1,4 @@
-# ترجمه فارسی کامل مقاله
+# ترجمه فارسی مقاله — نسخه کاری، ممیزی‌نشده
 
 **عنوان اصلی:** The effect of entrepreneurship education on graduate students’ entrepreneurial alertness and the mediating role of entrepreneurial mindset
 
